@@ -1,0 +1,12 @@
+# Create requirements.txt file
+requirements_content = """streamlit
+pandas
+scikit-learn
+numpy
+pickle-mixin
+"""
+
+with open('requirements.txt', 'w') as f:
+    f.write(requirements_content)
+
+print("requirements.txt created!")
